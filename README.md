@@ -34,5 +34,5 @@
 2. На доработку — задание выполнено частично или не выполнено совсем, в логике решения есть противоречия и существенные недостатки.
 
 ## Решение:
-[Node-exporter](https://github.com/AlexDedyaev/Load_testing_2/issues/2)
-[Telegraf](https://github.com/AlexDedyaev/Load_testing_2/issues/1)
+* [Telegraf](https://github.com/AlexDedyaev/Load_testing_2/issues/1)
+* [Node-exporter](https://github.com/AlexDedyaev/Load_testing_2/issues/2)
